@@ -10,3 +10,9 @@ As the main target is small business, so [@apinprastya](https://github.com/apinp
 Early development of Raspberry Pi test can be seen here : [youtube](https://www.youtube.com/watch?v=JVhIu3H9Nxo). The test is using Raspberry Pi B+.
 
 With raspberry we will able the minimize the consume of electricity, also cheaper on price of the computer it self.
+___
+I used Sultan since Jan 2021, it cover all my need, I don't need eye candy nor all the bells and whistles, I just need simple, light & fast POS system. Cashier in my store just one, occasionally it networked to laptop that act as back office for data entry. So simple system is a must so training is done by hours, light so my old PC can run it well, fast even with years of transaction data in database.
+
+And another kind of need, the OS kind, if Sultan can run on Linux that even better, so I don't have to pay for OS license.
+
+But, after years of using Sultan, there are needs for bug fixes, for better workflow and for new feature. But since original author [@apinprastya](https://github.com/apinprastya) busy and suggest user to find other maintainer, I feel that this is the time I have to hit the keyboard again :)
