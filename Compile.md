@@ -1,0 +1,1 @@
+Please look at original page at <https://github.com/apinprastya/sultan/wiki/Compile>
