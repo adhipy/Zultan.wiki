@@ -11,7 +11,7 @@ Early development of Raspberry Pi test can be seen here : [youtube](https://www.
 
 With raspberry we will able the minimize the consume of electricity, also cheaper on price of the computer it self.
 ___
-I used Sultan since Jan 2021, it cover all my need, I don't need eye candy nor all the bells and whistles, I just need simple, light & fast POS system. Cashier in my store just one, occasionally it networked to laptop that act as back office for data entry. So simple system is a must so training is done by hours, light so my old PC can run it well, fast even with years of transaction data in database.
+I used Sultan since Jan 2021, it cover all my need, I don't need eye candy nor all the bells and whistles, I just need simple, light & fast POS system. Cashier in my store just one, occasionally it networked to laptop that act as back office for data entry. A simple system is a must so training is done by hours, light so my old PC can run it well, fast even with years of transaction data in database.
 
 And another kind of need, the OS kind, if Sultan can run on Linux that even better, so I don't have to pay for OS license.
 
