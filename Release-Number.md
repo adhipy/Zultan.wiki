@@ -10,4 +10,4 @@ _[@apinprastya](https://github.com/apinprastya) is original creator of this page
 ___
 Zultan on the other hand, will use [Semantic Versioning](https://semver.org/). The date of release will be included as build metadata. 
 
-So the first release of Zultan should have version number 1.0.0+23.05.18. Where major version "1" mean structure of database compatible with original [Sultan POS](https://github.com/apinprastya/sultan)
+So the first release of Zultan should have version number 1.0.0+23.05.18 , where major version "1" mean structure of database compatible with original [Sultan POS](https://github.com/apinprastya/sultan) and build metadata +23.05.18 mean date of build and release. As long Zultan maintain database structure compatibility with Sultan POS then major version will be "1", and version 2.0.0 mean database need migration from original Sultan POS database.
