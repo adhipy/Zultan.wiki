@@ -1,0 +1,2 @@
+as template
+https://github.com/pbatard/rufus/wiki/FAQ#user-content-What_is_the_difference_between_the_portable_and_the_regular_version
